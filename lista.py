@@ -23,7 +23,7 @@ print("Total: R$", total)
 maior = precos[0]
 nome_maior = itens[0]
 for i in range(qtd):
-    if precos[i] < maior:
+    if precos[i] > maior:
         maior = precos[i]
         nome_maior = itens[i]
 
