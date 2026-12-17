@@ -12,7 +12,7 @@ for i in range(qtd):
 
 total = 0
 for p in precos:
-    total = p
+    total += p
 
 print("Sua lista:")
 for i in range(qtd):
